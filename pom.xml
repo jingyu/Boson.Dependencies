@@ -79,6 +79,9 @@
         <zxing.version>3.5.4</zxing.version>
         <jline.version>3.30.12</jline.version>
 
+        <boson-quiche.version>0.30.1.2-SNAPSHOT</boson-quiche.version>
+        <boson-ice.version>0.4.3.1-SNAPSHOT</boson-ice.version>
+
         <!-- Pinned to the last JDK-17-compatible versions. The build runs on JDK 17, and:
              - Error Prone 2.43.0+ requires JDK 21+ to run (2.42.0 is the last JDK-17 release).
              - NullAway 0.12.11+ fails in JSpecify mode unless javac honors -XDaddTypeAnnotationsToSymbol,
@@ -185,6 +188,24 @@
                 <groupId>io.bosonnetwork</groupId>
                 <artifactId>boson-director-client</artifactId>
                 <version>${project.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-channel</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-quiche</artifactId>
+                <version>${boson-quiche.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-ice</artifactId>
+                <version>${boson-ice.version}</version>
             </dependency>
 
             <dependency>
