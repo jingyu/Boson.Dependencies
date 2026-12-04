@@ -192,7 +192,7 @@
 
             <dependency>
                 <groupId>io.bosonnetwork</groupId>
-                <artifactId>boson-channel</artifactId>
+                <artifactId>boson-datachannel</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
@@ -201,11 +201,71 @@
                 <artifactId>boson-quiche</artifactId>
                 <version>${boson-quiche.version}</version>
             </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-quiche-native</artifactId>
+                <version>${boson-quiche.version}</version>
+                <classifier>macos-aarch64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-quiche-native</artifactId>
+                <version>${boson-quiche.version}</version>
+                <classifier>linux-x86_64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-quiche-native</artifactId>
+                <version>${boson-quiche.version}</version>
+                <classifier>linux-aarch64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-quiche-native</artifactId>
+                <version>${boson-quiche.version}</version>
+                <classifier>windows-x86_64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-quiche-native</artifactId>
+                <version>${boson-quiche.version}</version>
+                <classifier>windows-aarch64</classifier>
+            </dependency>
 
             <dependency>
                 <groupId>io.bosonnetwork</groupId>
                 <artifactId>boson-ice</artifactId>
                 <version>${boson-ice.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-ice-native</artifactId>
+                <version>${boson-ice.version}</version>
+                <classifier>macos-aarch64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-ice-native</artifactId>
+                <version>${boson-ice.version}</version>
+                <classifier>linux-x86_64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-ice-native</artifactId>
+                <version>${boson-ice.version}</version>
+                <classifier>linux-aarch64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-ice-native</artifactId>
+                <version>${boson-ice.version}</version>
+                <classifier>windows-x86_64</classifier>
+            </dependency>
+            <dependency>
+                <groupId>io.bosonnetwork</groupId>
+                <artifactId>boson-ice-native</artifactId>
+                <version>${boson-ice.version}</version>
+                <classifier>windows-aarch64</classifier>
             </dependency>
 
             <dependency>
